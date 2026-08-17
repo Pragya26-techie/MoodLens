@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+datasets
+scikit-learn
+fastapi
+pydantic
+Tensorflow
+uvicorn
