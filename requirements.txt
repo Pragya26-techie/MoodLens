@@ -6,5 +6,5 @@ datasets
 scikit-learn
 fastapi
 pydantic
-Tensorflow
+tensorflow
 uvicorn
